@@ -13,10 +13,12 @@ import os
 import shutil
 
 ENTRY = (
-    "Three stars. He waters me like an apology, drags me around like "
-    "furniture, and calls my brown leaves 'character'. "
-    "I'm only alive out of spite."
+    "Three stars. I get watered when his phone reminds him, fed never, "
+    "and repotted once, traumatically, in a mug. "
+    "Would not photosynthesise here again."
 )
+
+assert len(ENTRY) <= 199, f"entry is {len(ENTRY)} chars, limit is 199"
 
 
 def main() -> None:
